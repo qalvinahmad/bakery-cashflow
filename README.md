@@ -1,42 +1,41 @@
-<p align="center"><img src="images/icon.png" width="112" alt="Ikon BakeryCash"></p>
+<p align="center"><img src="images/icon.png" width="112" alt="BakeryCash icon"></p>
 
 <h1 align="center">BakeryCash</h1>
 
-<p align="center">Kasir dan pembukuan arus kas untuk toko roti: setiap penjualan, belanja bahan, dan biaya operasional tercatat, lalu langsung jadi laporan laba rugi.<br>
-<em>A cashier and cash-flow book for bakeries: every sale, ingredient purchase and running cost becomes a profit and loss report.</em></p>
+<p align="center">A cashier and cash-flow book for bakeries: every sale, ingredient purchase and running cost is recorded and turns straight into a profit and loss report.</p>
 
-<p align="center"><img src="images/promo.gif" width="720" alt="Cuplikan BakeryCash"></p>
+<p align="center"><img src="images/promo.gif" width="720" alt="BakeryCash preview"></p>
 
-<p align="center"><a href="https://bakery-cashflow.vercel.app">Buka aplikasi</a> · <a href="images/promo.mp4">Tonton video promo (MP4)</a></p>
+<p align="center"><a href="https://bakery-cashflow.vercel.app">Open the app</a> · <a href="images/promo.mp4">Watch the promo video (MP4)</a></p>
 
-## Fitur
+## Features
 
-- **Saldo per dompet.** Total saldo dipisah per tunai, rekening, dan QRIS, dengan ringkasan penjualan hari ini.
-- **Kasir.** Penjualan langsung, pre-order dengan DP, dan pencatatan pengeluaran dari satu layar. Struk bisa dicetak atau dibagikan.
-- **Produk dan modal.** Harga jual, modal bahan, margin, dan profit per potong untuk setiap roti.
-- **Bahan baku.** Harga per satuan, stok, lokasi gudang, dan peringatan produk yang stoknya kritis.
-- **Laba rugi.** Omzet, HPP dari bahan yang terjual, laba kotor, pengeluaran operasional, dan laba bersih per hari, minggu, bulan, atau seluruh periode. Kenaikan biaya yang tidak biasa ditandai.
-- **Rekap dan ekspor.** Ringkasan arus kas, produk terjual, dan pengeluaran per kategori, bisa diekspor ke PDF. Data juga bisa diimpor dari spreadsheet.
-- **Tutup kas harian, dapur, dan karyawan.** Catatan hasil produksi, biaya oven menganggur, dan data karyawan.
-- **Panduan.** Tur interaktif dan video tutorial di dalam aplikasi.
-- **PWA dan Android.** Bisa dipasang di tablet kasir atau ponsel.
+- **Balance per wallet.** Total balance split into cash, bank and QRIS, with today's sales summary.
+- **Cashier.** Walk-in sales, pre-orders with a deposit, and expense entries from one screen. Receipts can be printed or shared.
+- **Products and cost.** Selling price, ingredient cost, margin and profit per piece for every item.
+- **Ingredients.** Price per unit, stock, storage location, and alerts for products running low.
+- **Profit and loss.** Revenue, cost of goods sold, gross profit, operating expenses and net profit by day, week, month or all time. Unusual cost increases are flagged.
+- **Summary and export.** Cash-flow summary, items sold and expenses by category, exportable to PDF. Data can also be imported from a spreadsheet.
+- **Daily cash closing, kitchen and staff.** Production results, idle oven cost and staff records.
+- **Guidance.** An interactive tour and video tutorials inside the app.
+- **PWA and Android.** Installs on a cashier tablet or a phone.
 
-## Tampilan
+## Screens
 
 | | |
 |---|---|
-| ![Dashboard saldo](images/previews/preview-1.png) | ![Kasir](images/previews/preview-2.png) |
-| ![Produk dan modal](images/previews/preview-3.png) | ![Bahan baku](images/previews/preview-4.png) |
-| ![Laba rugi](images/previews/preview-5.png) | ![Rekap laporan](images/previews/preview-6.png) |
+| ![Balance dashboard](images/previews/preview-1.png) | ![Cashier](images/previews/preview-2.png) |
+| ![Products and cost](images/previews/preview-3.png) | ![Ingredients](images/previews/preview-4.png) |
+| ![Profit and loss](images/previews/preview-5.png) | ![Report summary](images/previews/preview-6.png) |
 
-Gambar dan video diambil dari aplikasi BakeryCash yang dijalankan di browser dengan data contoh. Foto produk adalah foto milik aplikasi. Nama toko, karyawan, transaksi, dan angka keuangan adalah data contoh, bukan data toko yang sebenarnya.
+The images and video were captured from the BakeryCash app running in a browser with sample data. The interface is in Indonesian, the language of the bakery it was built for. Product photos are the app's own. The store name, staff, transactions and all figures are sample data, not a real store's records.
 
-## Teknologi
+## Built with
 
-React 18 · TypeScript · Vite · Zustand · Supabase (PostgreSQL, Auth) · Framer Motion · jsPDF · SheetJS · PWA (Workbox) dan Android WebView · Vercel · GitHub Actions.
+React 18 · TypeScript · Vite · Zustand · Supabase (PostgreSQL, Auth) · Framer Motion · jsPDF · SheetJS · PWA (Workbox) and Android WebView · Vercel · GitHub Actions.
 
-## Kode sumber
+## Source code
 
-Repo ini adalah etalase BakeryCash. Kode sumbernya ada di repo privat dan bisa diperlihatkan atas permintaan.
+This repository is the BakeryCash showcase. The source code lives in a private repository and can be shown on request.
 
-![Repo privat BakeryCash](images/github-private.png)
+![BakeryCash private repository](images/github-private.png)
