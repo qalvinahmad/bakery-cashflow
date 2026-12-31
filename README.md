@@ -34,6 +34,11 @@ The images and video were captured from the BakeryCash app running in a browser 
 
 React 18 · TypeScript · Vite · Zustand · Supabase (PostgreSQL, Auth) · Framer Motion · jsPDF · SheetJS · PWA (Workbox) and Android WebView · Vercel · GitHub Actions.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 This repository is the BakeryCash showcase. The source code lives in a private repository and can be shown on request.
